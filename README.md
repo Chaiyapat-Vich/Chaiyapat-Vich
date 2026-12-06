@@ -13,10 +13,15 @@ I'm a 1st-year student in **Computer Engineering & Digital Technology (CEDT)** a
 
 ### 🛠️ Tech Stack & Tools
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | `Go` · `TypeScript` · `JavaScript` · `C++` · `HTML5` · `CSS3` |
-| **Tools & Workflow** | `Git` · `GitHub` · `VS Code` |
+**Languages:**
+<p>
+  <img src="https://skillicons.dev" alt="Languages" />
+</p>
+
+**Tools & Workflow:**
+<p>
+  <img src="https://skillicons.dev" alt="Tools" />
+</p>
 
 ---
 
