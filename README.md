@@ -13,18 +13,10 @@ I'm a 1st-year student in **Computer Engineering & Digital Technology (CEDT)** a
 
 ### 🛠️ Tech Stack & Tools
 
-**Languages:**
-![Go](https://shields.io)
-![TypeScript](https://shields.io)
-![JavaScript](https://shields.io)
-![C++](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-
-**Tools & Workflow:**
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![VS Code](https://shields.io)
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `Go` · `TypeScript` · `JavaScript` · `C++` · `HTML5` · `CSS3` |
+| **Tools & Workflow** | `Git` · `GitHub` · `VS Code` |
 
 ---
 
