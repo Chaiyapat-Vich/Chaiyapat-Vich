@@ -13,18 +13,14 @@ I'm a 1st-year student in **Computer Engineering & Digital Technology (CEDT)** a
 
 ### 🛠️ Tech Stack & Tools
 
-**Languages:**
-<p>
-  <img src="https://skillicons.dev" alt="Languages" />
-</p>
-
-**Tools & Workflow:**
-<p>
-  <img src="https://skillicons.dev" alt="Tools" />
-</p>
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `Go` · `TypeScript` · `JavaScript` · `C++` · `HTML5` · `CSS3` |
+| **Tools & Workflow** | `Git` · `GitHub` · `VS Code` |
 
 ---
 
 ### 📫 Connect with Me
 - **Email:** [chaiyapat.vich@gmail.com](mailto:chaiyapat.vich@gmail.com)
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **LinkedIn:** [linkedin.com/in/chaiyapat-vich](https://www.linkedin.com/in/chaiyapat-vich)
+
